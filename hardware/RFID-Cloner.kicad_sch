@@ -1,0 +1,20 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "6b1f3c2e-9a4d-4e57-8c11-2f0d5a7e9b31")
+	(paper "A4")
+	(title_block
+		(title "125 kHz RFID Reader / Cloner")
+		(date "2026-12-24")
+		(rev "1.0")
+		(company "Rayan")
+	)
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
